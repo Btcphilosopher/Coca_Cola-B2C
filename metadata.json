@@ -1,0 +1,6 @@
+{
+  "name": "Coca-Cola B2C Website",
+  "description": "A spectacular, supermodern B2C interactive brand experience for Coca-Cola featuring a 2.5D interactive bottle, synthesized sound effects, smooth animations, and a rich product collection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
